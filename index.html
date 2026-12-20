@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="Plot Launcher. Your home, your rules.">
+    <title>Plot Launcher</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #f1efe7;
+            color: #222222;
+            font-family: system-ui, sans-serif;
+        }
+
+        main {
+            max-width: 900px;
+            margin: auto;
+            padding: 32px;
+        }
+
+        header {
+            font-size: 32px;
+            font-weight: 800;
+        }
+
+        section {
+            padding: 100px 0;
+        }
+
+        h1 {
+            font-size: clamp(48px, 8vw, 90px);
+            line-height: 1;
+            letter-spacing: -4px;
+            margin: 20px 0;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+            max-width: 500px;
+        }
+
+        .label {
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+        }
+
+        .tile {
+            padding: 24px;
+            background: #e1dfd5;
+        }
+
+        footer {
+            padding: 40px 0;
+            font-size: 13px;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            body {
+                background: #171717;
+                color: #efede5;
+            }
+
+            .tile {
+                background: #292929;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>plot.</header>
+
+        <section>
+            <span class="label">ANDROID LAUNCHER</span>
+            <h1>Your home.<br>Your rules.</h1>
+            <p>
+                A modular, customizable Android launcher
+                designed around you.
+            </p>
+            <p>Coming soon on Google Play.</p>
+        </section>
+
+        <div class="grid">
+            <div class="tile">01 / Modular home</div>
+            <div class="tile">02 / Plot widgets</div>
+            <div class="tile">03 / Adaptive themes</div>
+            <div class="tile">04 / Multiple pages</div>
+        </div>
+
+        <footer>
+            © 2026 Plot Launcher · Globin Dev
+        </footer>
+    </main>
+</body>
+</html>
