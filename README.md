@@ -1,6 +1,6 @@
 # Plot Launcher website — GitHub Pages
 
-Upload the **contents** of this ZIP (not an enclosing folder) to your existing Plot Launcher repository root. In Settings → Pages, keep the existing main branch / root and domain plot.globin.dev. No DNS changes are needed. If your old website contains support.html, manually delete it in GitHub. This package contains no support/donation page or links.
+Upload the **contents** of this ZIP (not an enclosing folder) to your existing Plot Launcher repository root. In Settings → Pages, keep the existing main branch / root and domain plot.globin.dev. No DNS changes are needed. If your old website contains support.html, manually delete it in GitHub. If the previous website included changelog.html, delete that file too. This package contains no support/donation page or links.
 
 ## Add the Google Play link
 Open **assets/config.js**. Paste your exact Google Play listing URL as the value of playStoreUrl, between the quotes, e.g. https://play.google.com/store/apps/details?id=YOUR_CONFIRMED_PACKAGE. Every download CTA automatically links there after you commit. Until then the CTAs say "Google Play · link pending" and do not link to an incorrect app. Add a real privacy contact email in the same file.
@@ -22,7 +22,6 @@ The latest accessible application source was build 14_49 (lib/main.dart and test
 - assets/themes.js: 20 palettes derived from the reviewed app source.
 - widgets.html: searchable widget gallery.
 - themes.html: interactive palette demo; index.html: compact theme and arrangement demo.
-- changelog.html: replace development notes with your verified release versions and dates.
 - privacy.html / terms.html: review and finalize.
 - assets/plot-icon.png: icon and social preview.
 - 404.html: error page.
