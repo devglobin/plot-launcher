@@ -11,9 +11,9 @@ The latest accessible application source was build 14_49 (lib/main.dart and test
 ## Deploy
 1. Extract the ZIP on your computer.
 2. GitHub repository → Add file → Upload files.
-3. Drag the root files and assets folder into the upload area. Check index.html is at the repository root.
+3. Drag the root files and assets folder into the upload area. Check index.html is at the repository root. If you already set the Play Store link or contact, retain your existing assets/config.js.
 4. Commit to the Pages publishing branch.
-5. Verify the Actions deployment and visit https://plot.globin.dev/.
+5. Verify the Actions deployment and visit https://plot.globin.dev/. Refresh with Ctrl+F5 if an older design is cached.
 6. After privacy review, use https://plot.globin.dev/privacy.html in Play Console and in the app.
 
 ## Customize
@@ -27,3 +27,6 @@ The latest accessible application source was build 14_49 (lib/main.dart and test
 - 404.html: error page.
 
 No build step, external scripts, analytics, account forms, support page or package dependencies. The app itself is not included.
+
+## Navigation
+The main links are always visible on all pages, including narrow screens. The navigation uses HTML and CSS only and does not need a menu toggle or JavaScript.

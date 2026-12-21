@@ -7,10 +7,6 @@
   applyMode(stored || (mq.matches?'dark':'light'));
   modeButton?.addEventListener('click',()=>{const next=root.dataset.mode==='dark'?'light':'dark';applyMode(next);stored=next;try{localStorage.setItem('plot-site-mode',next)}catch{}});
   mq.addEventListener?.('change',e=>{if(!stored)applyMode(e.matches?'dark':'light')});
-  const nav=document.querySelector('.nav'),menu=document.querySelector('.menu-toggle');
-  menu?.addEventListener('click',()=>{let open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰'});
-  nav?.addEventListener('click',()=>{nav.classList.remove('open');menu?.setAttribute('aria-expanded','false');if(menu)menu.textContent='☰'});
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav?.classList.contains('open')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰';menu.focus()}});
   const config=window.PLOT_CONFIG||{};
   let playUrl='';try{const u=new URL(config.playStoreUrl);if(u.protocol==='https:'&&u.hostname==='play.google.com'&&u.pathname==='/store/apps/details'&&u.searchParams.get('id'))playUrl=u.href}catch{}
   document.querySelectorAll('[data-play-link]').forEach(link=>{if(playUrl){link.href=playUrl;link.removeAttribute('aria-disabled');link.textContent='Get on Google Play ↗'}else{link.removeAttribute('href');link.setAttribute('aria-disabled','true');link.textContent='Google Play — coming soon'}});
